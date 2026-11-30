@@ -37,7 +37,7 @@
     "chai": "^6.3.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-jsdoc": "^65.5.2",
+    "eslint-plugin-jsdoc": "^65.5.7",
     "globals": "^17.14.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
